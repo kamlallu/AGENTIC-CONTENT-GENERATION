@@ -1,6 +1,6 @@
 #  Agentic Content Generation
 
-This is my take-home assignment for the GenAI Engineer role at NxtWave.
+This is my take-home assignment for the GenAI Engineer role.
 
 The task was to build a system which can generate a beginner lesson for a topic, check the lesson, and improve it if there is any problem.
 
